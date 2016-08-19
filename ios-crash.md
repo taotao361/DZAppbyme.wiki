@@ -118,6 +118,5 @@ xcrun atos -o appName.app.dSYM/Contents/Resources/DWARF/appName -l 0x1000dc000 -
 
 参考：
 
-命令行工具解析Crash文件,dSYM文件进行符号化
-
-分析iOS Crash文件：符号化iOS Crash文件的3种方法
+http://www.jianshu.com/p/0b6f5148dab8
+http://www.cocoachina.com/industry/20140514/8418.html
